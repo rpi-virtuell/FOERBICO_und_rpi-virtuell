@@ -104,47 +104,34 @@ In fünf Sessions standen insbesondere zwei Themenkomplexe im Mittelpunkt: demok
 
 ![TUN-Konferenz-Sessions](IMG_3650.jpeg)
 
-## Demokratie braucht Haltung – auch und gerade in der Schule
+## Demokratie braucht Haltung - auch und gerade in der Schule
 
 Den Auftakt bildete die Session „Mythos Neutralität – Demokratische Haltung im Schulalltag“ von Lauren Sychold vom Heinrich-Heine-Gymnasium Dortmund.
+Schon die Diskussion zu Beginn machte deutlich, wie viele Aspekte wir mit Demokratie verbinden: Freiheit, Meinungsfreiheit, Mitbestimmung, Menschenrechte, Gleichberechtigung, Toleranz und Teilhabe. Doch Demokratie ist weit mehr als eine Herrschaftsform. Sie ist auch eine Gesellschafts- und Lebensform – und damit etwas, das im schulischen Alltag täglich erfahrbar werden sollte. Fairness, Vielfalt, Solidarität und Selbstorganisation gehören ebenso dazu wie ein respektvolles Miteinander im Kollegium. Schließlich haben Lehrkräfte auch eine wichtige Vorbildfunktion.
 
-Schon die Diskussion zu Beginn machte deutlich, wie viele Aspekte wir mit Demokratie verbinden: Freiheit, Meinungsfreiheit, Mitbestimmung, Menschenrechte, Gleichberechtigung, Toleranz und Teilhabe. Doch Demokratie ist weit mehr als eine Herrschaftsform. Sie ist auch eine Gesellschafts- und Lebensform – und damit etwas, das im schulischen Alltag täglich erfahrbar werden sollte.
-
-Fairness, Vielfalt, Solidarität und Selbstorganisation gehören ebenso dazu wie ein respektvolles Miteinander im Kollegium. Schließlich haben Lehrkräfte auch eine wichtige Vorbildfunktion.
-
-Besonders spannend war die Auseinandersetzung mit dem vermeintlichen Neutralitätsgebot. Ein zentraler Punkt der Session: Der Beutelsbacher Konsens beinhaltet kein allgemeines Neutralitätsgebot. Seine drei Grundprinzipien sind das Überwältigungsverbot, das Kontroversitätsgebot und die Schüler:innenorientierung.
-
-Das bedeutet: Schülerinnen und Schüler dürfen nicht politisch überwältigt werden. Kontroverse Themen müssen als solche behandelt werden. Gleichzeitig müssen ihre Interessen, Lebenswelten und Möglichkeiten zur eigenen Urteilsbildung berücksichtigt werden.
+Besonders spannend war die Auseinandersetzung mit dem vermeintlichen Neutralitätsgebot. Ein zentraler Punkt der Session: Der Beutelsbacher Konsens beinhaltet kein allgemeines Neutralitätsgebot. Seine drei Grundprinzipien sind das Überwältigungsverbot, das Kontroversitätsgebot und die Schüler:innenorientierung. Das bedeutet: Schülerinnen und Schüler dürfen nicht politisch überwältigt werden. Kontroverse Themen müssen als solche behandelt werden. Gleichzeitig müssen ihre Interessen, Lebenswelten und Möglichkeiten zur eigenen Urteilsbildung berücksichtigt werden.
 
 Aber bedeutet Kontroversität, dass wirklich jede Position gleichberechtigt im Raum stehen muss? Was ist beispielsweise mit Verschwörungserzählungen oder menschenfeindlichen Aussagen? Und wie gehen wir damit um, wenn politische Positionen zwar kontrovers diskutiert werden, rechtliche und verfassungsrechtliche Grenzen aber bereits klar definiert sind?
 
 Die Diskussion zeigte: Lehrkräfte müssen antidemokratischen, rassistischen und extremistischen Äußerungen deutlich entgegentreten. Es geht nicht darum, zu jeder politischen Frage eine neutrale Position einzunehmen, sondern darum, für die freiheitlich-demokratische Grundordnung einzustehen und gleichzeitig einen offenen, respektvollen Diskurs zu ermöglichen.
 
-Ein weiterer wichtiger Gedanke: Demokratie muss für junge Menschen attraktiv und erlebbar sein. Social Media gehört längst zur Lebensrealität vieler Schülerinnen und Schüler. Populistische Botschaften erreichen Jugendliche dort häufig sehr direkt. Schule sollte deshalb nicht gegen diese Realität arbeiten, sondern sie aufgreifen.
+Ein weiterer wichtiger Gedanke aus der Session: Demokratie muss für junge Menschen attraktiv und erlebbar sein. Social Media gehört längst zur Lebensrealität vieler Schülerinnen und Schüler. Populistische Botschaften erreichen Jugendliche dort häufig sehr direkt. Schule sollte deshalb nicht gegen diese Realität arbeiten, sondern sie aufgreifen.
 
 Statt Jugendlichen lediglich zu sagen, was sie nicht wählen oder denken sollen, können wir beispielsweise Parteiprogramme, konkrete Aussagen und mögliche Konsequenzen gemeinsam untersuchen. Auch die gemeinsame Klärung von Begriffen ist wichtig: Was bedeutet eigentlich „ehrenlos“? Was verstehen wir unter Freiheit? Und wo erleben junge Menschen tatsächlich Selbstbestimmung?
 
 Die intensive Diskussion war ein positives Zeichen: Demokratiebildung bewegt viele Menschen. Und es wurde deutlich, dass wir damit nicht allein sind. Es gibt viele, die Demokratie nicht aufgeben, sondern gemeinsam für sie einstehen möchten.
 
-**Eine wichtige Erkenntnis aus dieser Session: Demokratische Haltung ist kein freiwilliges Extra, sondern Teil unseres pädagogischen Auftrags.**
-
 ## OER: Offen ist gut – aber wie finden wir eigentlich das passende Material?
 
-Mit der Session „OER ist gut, macht aber viel Arbeit?“ von Henry Steinhau (iRights.Lab) begann der zweite große Themenblock.
+Mit der Session „OER ist gut, macht aber viel Arbeit?“ von Henry Steinhau (iRights.Lab) begann der zweite große Themenblock. Eine überraschende Erkenntnis gleich zu Beginn: Für viele Teilnehmende war Open Educational Resources (OER) noch völliges Neuland. Die Begriffe, Plattformen und Möglichkeiten waren kaum bekannt. Dabei begegnen uns Fragen des Urheberrechts im schulischen Alltag ständig. Darf ich ein Bild verwenden? Kann ich ein Arbeitsblatt weitergeben? Welche Rechte habe ich an selbst erstellten Materialien? Und was passiert, wenn ich Inhalte aus unterschiedlichen Quellen miteinander kombiniere?
 
-Eine überraschende Erkenntnis gleich zu Beginn: Für viele Teilnehmende war Open Educational Resources (OER) noch völliges Neuland. Die Begriffe, Plattformen und Möglichkeiten waren kaum bekannt.
-
-Dabei begegnen uns Fragen des Urheberrechts im schulischen Alltag ständig. Darf ich ein Bild verwenden? Kann ich ein Arbeitsblatt weitergeben? Welche Rechte habe ich an selbst erstellten Materialien? Und was passiert, wenn ich Inhalte aus unterschiedlichen Quellen miteinander kombiniere?
-
-Henry Steinhau gab einen Einblick in die rechtlichen Grundlagen und zeigte, wie Creative-Commons-Lizenzen dabei helfen können, Materialien rechtssicher zu teilen und weiterzuverwenden.
+Henry Steinhau von [irights.info](https://irights.info/) gab einen Einblick in die rechtlichen Grundlagen und zeigte, wie [Creative-Commons-Lizenzen](https://creativecommons.org/) dabei helfen können, Materialien rechtssicher zu teilen und weiterzuverwenden.
 
 Ein wichtiger Punkt: Urheberrecht und Nutzungsrechte sind nicht dasselbe. Urheber:innen bleiben Urheber:innen ihrer Werke, können aber anderen bestimmte Nutzungsrechte einräumen. Creative-Commons-Lizenzen bieten dafür vorformulierte Möglichkeiten.
 
 Doch wie findet man überhaupt geeignetes Material?
 
-Hier wurde deutlich, dass die Maschinenlesbarkeit von Lizenzen eine entscheidende Rolle spielt. Wenn Materialien und ihre Lizenzinformationen entsprechend ausgezeichnet sind, können Suchmaschinen und spezialisierte Plattformen sie besser erkennen und auffindbar machen.
-
-Vorgestellt wurden unter anderem Openverse, Wikimedia, Wir lernen online, Mundo, ZUM und H5P.
+Hier wurde deutlich, dass die Maschinenlesbarkeit von Lizenzen eine entscheidende Rolle spielt. Wenn Materialien und ihre Lizenzinformationen entsprechend ausgezeichnet sind, können Suchmaschinen und spezialisierte Plattformen sie besser erkennen und auffindbar machen. Vorgestellt wurden unter anderem [Openverse](https://openverse.org/), [Wikimedia](https://commons.wikimedia.org/wiki/Hauptseite), [Wir lernen online](https://www.wirlernenonline.de/) oder [ORCA.nrw](https://www.orca.nrw/).
 
 Auch die Kennzeichnung eigener Materialien wurde thematisiert. Die TULLU-Regel bietet dafür eine praktische Orientierung:
 
@@ -158,13 +145,11 @@ Eine hilfreiche Erinnerung daran, dass Offenheit nicht bedeutet, auf Quellenanga
 
 ## Wer entscheidet eigentlich über die Qualität von OER?
 
-Die nächste Session mit Christina König vom FWU griff eine Frage auf, die vermutlich viele Lehrkräfte beschäftigt: Was bringt mir OER ganz konkret für meinen Unterricht? Denn die Realität sieht häufig so aus: Man sucht im Internet nach geeigneten Materialien, findet verschiedene Arbeitsblätter und Präsentationen und bastelt sich daraus etwas Passendes zusammen. Bis das richtige Material gefunden und an die eigenen Bedürfnisse angepasst ist, vergeht viel Zeit. Manchmal ist es sogar einfacher, mit KI selbst etwas zu erstellen. Genau hier liegt eine zentrale Herausforderung für OER: Offen verfügbare Materialien allein reichen nicht aus. Sie müssen auch auffindbar, qualitativ hochwertig und für den Unterricht tatsächlich brauchbar sein.
+Die nächste Session mit Christina König vom [FWU](https://fwu.de/) griff eine Frage auf, die vermutlich viele Lehrkräfte beschäftigt: Was bringt mir OER ganz konkret für meinen Unterricht? Denn die Realität sieht häufig so aus: Man sucht im Internet nach geeigneten Materialien, findet verschiedene Arbeitsblätter und Präsentationen und bastelt sich daraus etwas Passendes zusammen. Bis das richtige Material gefunden und an die eigenen Bedürfnisse angepasst ist, vergeht viel Zeit. Manchmal ist es sogar einfacher, mit KI selbst etwas zu erstellen. Genau hier liegt eine zentrale Herausforderung für OER: Offen verfügbare Materialien allein reichen nicht aus. Sie müssen auch auffindbar, qualitativ hochwertig und für den Unterricht tatsächlich brauchbar sein.
 
 In der Diskussion wurde deutlich, dass viele Lehrkräfte sich eine verlässliche redaktionelle Begleitung wünschen. Ein Mehraugenprinzip, bei dem Materialien von anderen Lehrkräften geprüft werden, könnte helfen. Gleichzeitig stellt sich die Frage, wer diese Arbeit übernimmt und wie viel Zeit dafür zur Verfügung steht. Denn Qualität ist nicht immer objektiv. Was eine Lehrkraft als gelungenes Material empfindet, muss für eine andere noch lange nicht passen.
 
-Besonders deutlich wurde der Wunsch nach einer funktionierenden Struktur: Plattformen, die Materialien übersichtlich nach Themen, Altersstufen und Prüfungsanforderungen sortieren und eine verlässliche Qualitätssicherung bieten.
-
-Die Diskussion machte aber auch ein grundlegendes Problem sichtbar: Viele Lehrkräfte kennen Plattformen wie Mundo oder Wir lernen online überhaupt nicht. Und selbst wenn sie bekannt sind, ist der persönliche Mehrwert von OER nicht automatisch erkennbar.
+Die Diskussion machte aber auch ein grundlegendes Problem sichtbar: Viele Lehrkräfte kennen Plattformen wie [Mundo](https://mundo.schule/) überhaupt nicht. Und selbst wenn sie bekannt sind, ist der persönliche Mehrwert von OER nicht automatisch erkennbar.
 
 ## KI trifft OER: Neue Möglichkeiten, neue rechtliche Grauzonen
 
@@ -178,7 +163,7 @@ Die Diskussion zeigte: Hier gibt es noch viele offene Fragen. Umso wichtiger ist
 
 ## OER ohne OER – muss ich eigentlich wissen, dass ich offen arbeite?
 
-In der abschließenden Session mit Christina König wurde es noch einmal ganz praktisch. Viele Lehrkräfte teilen ihre Materialien gerne – allerdings häufig innerhalb der eigenen Schule. In Fachschaftsordnern oder Schulclouds werden Arbeitsblätter, Präsentationen und Unterrichtsideen gesammelt und untereinander ausgetauscht. Das funktioniert im Alltag oft gut. Warum also sollte man sich zusätzlich mit OER beschäftigen? Eine Antwort darauf ist die Möglichkeit, Materialien auch über die eigene Schule hinaus zugänglich zu machen. Offene Lizenzen schaffen Klarheit darüber, was andere mit den eigenen Materialien tun dürfen. Sie ermöglichen die Weiterverwendung, Anpassung und Weitergabe unter definierten Bedingungen. Doch auch hier zeigte sich ein Problem: Der Weg zu passenden Materialien ist häufig zu aufwendig. Lehrkräfte haben wenig Zeit für umfangreiche Recherchen und möchten nicht aus zahlreichen Einzelmaterialien erst mühsam ein eigenes Unterrichtskonzept zusammenstellen.
+In der abschließenden Session mit Christina König wurde es noch einmal ganz konkret. Viele Lehrkräfte teilen ihre Materialien gerne, allerdings häufig innerhalb der eigenen Schule. In Fachschaftsordnern oder Schulclouds werden Arbeitsblätter, Präsentationen und Unterrichtsideen gesammelt und untereinander ausgetauscht. Das funktioniert im Alltag oft gut. Warum also sollte man sich zusätzlich mit OER beschäftigen? Eine Antwort darauf ist die Möglichkeit, Materialien auch über die eigene Schule hinaus zugänglich zu machen. Offene Lizenzen schaffen Klarheit darüber, was andere mit den eigenen Materialien tun dürfen. Sie ermöglichen die Weiterverwendung, Anpassung und Weitergabe unter definierten Bedingungen. Doch auch hier zeigte sich ein Problem: Der Weg zu passenden Materialien ist häufig zu aufwendig. Lehrkräfte haben wenig Zeit für umfangreiche Recherchen und möchten nicht aus zahlreichen Einzelmaterialien erst mühsam ein eigenes Unterrichtskonzept zusammenstellen.
 
 Die Diskussion führte deshalb zurück zu einer zentralen Frage: Was ist der konkrete Mehrwert von OER für Lehrkräfte? 
 
