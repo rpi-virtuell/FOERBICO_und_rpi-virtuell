@@ -1,10 +1,108 @@
-# TUN-Konferenz 2026: Vernetzung, Inspiration und ganz viel Flower Power 🌸
+---
+# commonMetadata
+'@context': https://schema.org/
+creativeWorkStatus: Published
+name: 'TUN-Konferenz 2026: Vernetzung, Inspiration und ganz viel Flower Power 🌸'
+description: >-
+  Die TUN-Konferenz 2026 bot spannende Impulse und intensive Diskussionen rund um Demokratiebildung, Open Educational Resources (OER) und den Einsatz von Künstlicher Intelligenz im Bildungsbereich. Neben vielen neuen Denkanstößen stand vor allem eines im Mittelpunkt: Vernetzung, Austausch und die gemeinsame Gestaltung einer zukunftsfähigen Bildung.
+license: https://creativecommons.org/licenses/by/4.0/deed.de
+id: https://oer.community/tun-konferenz-2026
+creator:
+  - givenName: Gina
+    familyName: Buchwald-Chassée
+    type: Person
+    affiliation:
+      name: Comenius-Institut
+      id: https://ror.org/025e8aw85
+      type: Organization
+inLanguage:
+  - de
+about:
+  - https://w3id.org/kim/hochschulfaechersystematik/n0
+image: https://oer.community/tun-konferenz-2026/IMG_3648.jpeg
+learningResourceType:
+  - https://w3id.org/kim/hcrt/text
+  - https://w3id.org/kim/hcrt/web_page
+educationalLevel:
+  - https://w3id.org/kim/educationalLevel/level_A
+datePublished: '2026-12-04'
+keywords:
+  - Barcamp
+  - Demokratiebildung
+  - Open Educational Resources (OER)
+  - OERcamp
+  - FOERBICO in Kontakt
+  - Creative Commons
+
+# staticSiteGenerator
+author:
+  - Gina Buchwald-Chassée
+title: 'TUN-Konferenz 2026: Vernetzung, Inspiration und ganz viel Flower Power 🌸'
+cover:
+  relative: true
+  image: IMG_3648.jpeg
+  alt: 'Eingang vom Heinrich-Heine-Gymnasium Dortmund mit Banner zur TUN-Konferenz 2026'
+  hiddenInSingle: true
+summary: >-
+  Die TUN-Konferenz 2026 bot inspirierende Einblicke in Demokratiebildung, OER und KI. Im Mittelpunkt standen Haltung, Offenheit und die Frage, wie wir Bildung gemeinsam zukunftsfähig gestalten können.
+url: tun-konferenz-2026
+tags:
+  - Barcamp
+  - Demokratiebildung
+  - Open Educational Resources (OER)
+  - OERcamp
+  - FOERBICO in Kontakt
+  - Creative Commons
+# bilder  (Konvention: bildattribution.md · Schlüssel = Dateiname oder Hash-URL)
+# Lizenz nach Footer von oer.community: CC BY FOERBICO, soweit nicht anders angegeben.
+bilder:
+  IMG_3648.jpeg:
+    alt: 'Eingang vom Heinrich-Heine-Gymnasium Dortmund mit Banner zur TUN-Konferenz 2026'
+    title: Eingang zur TUN-Konferenz
+    sourceUrl: https://oer.community/tun-konferenz-2026
+    author: FOERBICO
+    authorUrl: https://oer.community/
+    licence: CC BY 4.0
+    licenceUrl: https://creativecommons.org/licenses/by/4.0/deed.de
+    keywords: ['TUN-Konferenz', 'FOERBICO', 'OERcamp', 'Barcamp', 'Gymnasium', 'Dortmund', 'Schulentwicklung']
+  IMG_3649.jpeg:
+    alt: 'Roll-up zur TUN-Konferenz mit OERcamp in Dortmund'
+    title: TUN und Bildung blüht auf
+    sourceUrl: https://oer.community/tun-konferenz-2026
+    author: FOERBICO
+    authorUrl: https://oer.community/
+    licence: CC BY 4.0
+    licenceUrl: https://creativecommons.org/licenses/by/4.0/deed.de
+    keywords: ['TUN-Konferenz', 'FOERBICO', 'OERcamp', 'Barcamp', 'Gymnasium', 'Dortmund', 'Schulentwicklung']
+  IMG_3650.jpeg:
+    alt: 'Bühne in Schulaula zur Vorstellung der Sessions der TUN-Konferenz'
+    title: Vorstellung der Sessions bei der TUN-Konferenz
+    sourceUrl: https://oer.community/tun-konferenz-2026
+    author: FOERBICO
+    authorUrl: https://oer.community/
+    licence: CC BY 4.0
+    licenceUrl: https://creativecommons.org/licenses/by/4.0/deed.de
+    keywords: ['TUN-Konferenz', 'FOERBICO', 'OERcamp', 'Barcamp', 'Gymnasium', 'Dortmund', 'Schulentwicklung']
+  IMG_3652.jpeg:
+    alt: 'Fenster mit Rückmeldung auf Klebezetteln zur Frage, was heute in mir aufgeblüht ist'
+    title: Was heute bei mir aufblühen soll
+    sourceUrl: https://oer.community/tun-konferenz-2026
+    author: FOERBICO
+    authorUrl: https://oer.community/
+    licence: CC BY 4.0
+    licenceUrl: https://creativecommons.org/licenses/by/4.0/deed.de
+    keywords: ['TUN-Konferenz', 'FOERBICO', 'OERcamp', 'Barcamp', 'Gymnasium', 'Dortmund', 'Schulentwicklung']
+---
+
+![TUN-Roll-Up](IMG_3649.jpeg)
 
 Wie können wir Demokratie im Schulalltag lebendig gestalten? Wie gelingt es, Bildungsmaterialien offen zu teilen, ohne dabei den Überblick über Urheberrechte und Qualität zu verlieren? Und welche Rolle spielt Künstliche Intelligenz künftig bei der Erstellung und Nutzung von Lehr- und Lernmaterialien?
 
 Mit diesen und vielen weiteren Fragen beschäftigte sich die TUN-Konferenz 2026. Unter dem Motto „Vernetzung, Inspiration und ganz viel Flower Power“ bot die Veranstaltung Raum für spannende Impulse, intensive Diskussionen und den Austausch mit Menschen, die Schule und Bildung aktiv mitgestalten möchten.
 
 In fünf Sessions standen insbesondere zwei Themenkomplexe im Mittelpunkt: demokratische Haltung im Schulalltag sowie die Chancen und Herausforderungen von Open Educational Resources (OER) im Zusammenspiel mit Künstlicher Intelligenz.
+
+![TUN-Konferenz-Sessions](IMG_3650.jpeg)
 
 ## Demokratie braucht Haltung – auch und gerade in der Schule
 
@@ -60,17 +158,9 @@ Eine hilfreiche Erinnerung daran, dass Offenheit nicht bedeutet, auf Quellenanga
 
 ## Wer entscheidet eigentlich über die Qualität von OER?
 
-Die nächste Session mit Christina König vom FWU griff eine Frage auf, die vermutlich viele Lehrkräfte beschäftigt: Was bringt mir OER ganz konkret für meinen Unterricht?
+Die nächste Session mit Christina König vom FWU griff eine Frage auf, die vermutlich viele Lehrkräfte beschäftigt: Was bringt mir OER ganz konkret für meinen Unterricht? Denn die Realität sieht häufig so aus: Man sucht im Internet nach geeigneten Materialien, findet verschiedene Arbeitsblätter und Präsentationen und bastelt sich daraus etwas Passendes zusammen. Bis das richtige Material gefunden und an die eigenen Bedürfnisse angepasst ist, vergeht viel Zeit. Manchmal ist es sogar einfacher, mit KI selbst etwas zu erstellen. Genau hier liegt eine zentrale Herausforderung für OER: Offen verfügbare Materialien allein reichen nicht aus. Sie müssen auch auffindbar, qualitativ hochwertig und für den Unterricht tatsächlich brauchbar sein.
 
-Denn die Realität sieht häufig so aus: Man sucht im Internet nach geeigneten Materialien, findet verschiedene Arbeitsblätter und Präsentationen und bastelt sich daraus etwas Passendes zusammen. Bis das richtige Material gefunden und an die eigenen Bedürfnisse angepasst ist, vergeht viel Zeit.
-
-Manchmal ist es sogar einfacher, mit KI selbst etwas zu erstellen.
-
-Genau hier liegt eine zentrale Herausforderung für OER: Offen verfügbare Materialien allein reichen nicht aus. Sie müssen auch auffindbar, qualitativ hochwertig und für den Unterricht tatsächlich brauchbar sein.
-
-In der Diskussion wurde deutlich, dass viele Lehrkräfte sich eine verlässliche redaktionelle Begleitung wünschen. Ein Mehraugenprinzip, bei dem Materialien von anderen Lehrkräften geprüft werden, könnte helfen. Gleichzeitig stellt sich die Frage, wer diese Arbeit übernimmt und wie viel Zeit dafür zur Verfügung steht.
-
-Denn Qualität ist nicht immer objektiv. Was eine Lehrkraft als gelungenes Material empfindet, muss für eine andere noch lange nicht passen.
+In der Diskussion wurde deutlich, dass viele Lehrkräfte sich eine verlässliche redaktionelle Begleitung wünschen. Ein Mehraugenprinzip, bei dem Materialien von anderen Lehrkräften geprüft werden, könnte helfen. Gleichzeitig stellt sich die Frage, wer diese Arbeit übernimmt und wie viel Zeit dafür zur Verfügung steht. Denn Qualität ist nicht immer objektiv. Was eine Lehrkraft als gelungenes Material empfindet, muss für eine andere noch lange nicht passen.
 
 Besonders deutlich wurde der Wunsch nach einer funktionierenden Struktur: Plattformen, die Materialien übersichtlich nach Themen, Altersstufen und Prüfungsanforderungen sortieren und eine verlässliche Qualitätssicherung bieten.
 
@@ -78,55 +168,27 @@ Die Diskussion machte aber auch ein grundlegendes Problem sichtbar: Viele Lehrkr
 
 ## KI trifft OER: Neue Möglichkeiten, neue rechtliche Grauzonen
 
-Wie verändert Künstliche Intelligenz die Arbeit mit offenen Bildungsmaterialien? Dieser Frage widmete sich eine weitere Session mit Henry Steinhau.
+Wie verändert Künstliche Intelligenz die Arbeit mit offenen Bildungsmaterialien? Dieser Frage widmete sich eine weitere Session mit Henry Steinhau. Die Verbindung von KI und OER eröffnet viele Möglichkeiten, wirft aber gleichzeitig neue rechtliche Fragen auf. 
 
-Die Verbindung von KI und OER eröffnet viele Möglichkeiten, wirft aber gleichzeitig neue rechtliche Fragen auf.
+Wer ist eigentlich Urheber:in eines KI-generierten Werkes? Kann ein besonders aufwendig formulierter Prompt urheberrechtlich geschützt sein? Und was passiert, wenn urheberrechtlich geschützte Materialien in eine KI-Anwendung hochgeladen werden? Ein wichtiger Grundsatz des Urheberrechts: Urheber:in kann nur eine natürliche Person sein. Eine Maschine selbst kann also keine Urheberrechte erwerben. Bei KI-generierten Inhalten stellt sich deshalb die Frage, ob und in welchem Umfang eine menschliche schöpferische Leistung vorliegt. Auch bei Prompts ist die Rechtslage nicht abschließend geklärt. Eine einfache Handlungsanweisung dürfte in der Regel keine ausreichende Schöpfungshöhe erreichen. Bei komplexen kreativen Dialogen und umfangreichen Gestaltungsprozessen kann die Bewertung schwieriger werden.
 
-Wer ist eigentlich Urheber:in eines KI-generierten Werkes? Kann ein besonders aufwendig formulierter Prompt urheberrechtlich geschützt sein? Und was passiert, wenn urheberrechtlich geschützte Materialien in eine KI-Anwendung hochgeladen werden?
-
-Ein wichtiger Grundsatz des Urheberrechts: Urheber:in kann nur eine natürliche Person sein. Eine Maschine selbst kann also keine Urheberrechte erwerben. Bei KI-generierten Inhalten stellt sich deshalb die Frage, ob und in welchem Umfang eine menschliche schöpferische Leistung vorliegt.
-
-Auch bei Prompts ist die Rechtslage nicht abschließend geklärt. Eine einfache Handlungsanweisung dürfte in der Regel keine ausreichende Schöpfungshöhe erreichen. Bei komplexen kreativen Dialogen und umfangreichen Gestaltungsprozessen kann die Bewertung schwieriger werden.
-
-Darüber hinaus wurde auf die Kennzeichnungspflichten für bestimmte KI-generierte Inhalte im Rahmen der europäischen KI-Verordnung eingegangen.
-
-Neben den rechtlichen Aspekten wurden auch die Schattenseiten von KI angesprochen: der hohe Ressourcenverbrauch, mögliche Datenabflüsse und neue Abhängigkeiten von Anbietern.
-
-Besonders wichtig für den schulischen Alltag war der Hinweis, dass urheberrechtlich geschütztes Material nicht einfach in KI-Anwendungen hochgeladen werden sollte. Auch die sogenannte Bildungsschranke lässt sich nicht ohne Weiteres auf jede KI-Nutzung übertragen.
-
-Gleichzeitig kann KI natürlich bei der Erstellung eigener OER-Materialien unterstützen. Die Frage bleibt, wie wir die Möglichkeiten sinnvoll nutzen, ohne rechtliche und ethische Aspekte aus dem Blick zu verlieren.
+Darüber hinaus wurde auf die Kennzeichnungspflichten für bestimmte KI-generierte Inhalte im Rahmen der europäischen KI-Verordnung eingegangen. Neben den rechtlichen Aspekten wurden auch die Schattenseiten von KI angesprochen: der hohe Ressourcenverbrauch, mögliche Datenabflüsse und neue Abhängigkeiten von Anbietern. Besonders wichtig für den schulischen Alltag war der Hinweis, dass urheberrechtlich geschütztes Material nicht einfach in KI-Anwendungen hochgeladen werden sollte. Auch die sogenannte Bildungsschranke lässt sich nicht ohne Weiteres auf jede KI-Nutzung übertragen. Gleichzeitig kann KI natürlich bei der Erstellung eigener OER-Materialien unterstützen. Die Frage bleibt, wie wir die Möglichkeiten sinnvoll nutzen, ohne rechtliche und ethische Aspekte aus dem Blick zu verlieren.
 
 Die Diskussion zeigte: Hier gibt es noch viele offene Fragen. Umso wichtiger ist es, sich mit den Entwicklungen auseinanderzusetzen und nicht davon auszugehen, dass alles, was technisch möglich ist, automatisch auch rechtlich erlaubt ist.
 
 ## OER ohne OER – muss ich eigentlich wissen, dass ich offen arbeite?
 
-In der abschließenden Session mit Christina König wurde es noch einmal ganz praktisch.
+In der abschließenden Session mit Christina König wurde es noch einmal ganz praktisch. Viele Lehrkräfte teilen ihre Materialien gerne – allerdings häufig innerhalb der eigenen Schule. In Fachschaftsordnern oder Schulclouds werden Arbeitsblätter, Präsentationen und Unterrichtsideen gesammelt und untereinander ausgetauscht. Das funktioniert im Alltag oft gut. Warum also sollte man sich zusätzlich mit OER beschäftigen? Eine Antwort darauf ist die Möglichkeit, Materialien auch über die eigene Schule hinaus zugänglich zu machen. Offene Lizenzen schaffen Klarheit darüber, was andere mit den eigenen Materialien tun dürfen. Sie ermöglichen die Weiterverwendung, Anpassung und Weitergabe unter definierten Bedingungen. Doch auch hier zeigte sich ein Problem: Der Weg zu passenden Materialien ist häufig zu aufwendig. Lehrkräfte haben wenig Zeit für umfangreiche Recherchen und möchten nicht aus zahlreichen Einzelmaterialien erst mühsam ein eigenes Unterrichtskonzept zusammenstellen.
 
-Viele Lehrkräfte teilen ihre Materialien gerne – allerdings häufig innerhalb der eigenen Schule. In Fachschaftsordnern oder Schulclouds werden Arbeitsblätter, Präsentationen und Unterrichtsideen gesammelt und untereinander ausgetauscht.
+Die Diskussion führte deshalb zurück zu einer zentralen Frage: Was ist der konkrete Mehrwert von OER für Lehrkräfte? 
 
-Das funktioniert im Alltag oft gut. Warum also sollte man sich zusätzlich mit OER beschäftigen?
+Wenn selbst erstellte Materialien mit KI schneller und passgenauer produziert werden können, wenn vorhandene Materialien schwer auffindbar sind und wenn ihre Qualität nicht zuverlässig eingeschätzt werden kann, wird es schwierig, Lehrkräfte für offene Bildungsmaterialien zu begeistern. Der Wunsch ist daher klar: Es braucht übersichtliche, verlässliche und gut strukturierte Plattformen, die Materialien nach Themen, Altersstufen und Prüfungsanforderungen sortieren und eine fachliche Qualitätssicherung bieten.
 
-Eine Antwort darauf ist die Möglichkeit, Materialien auch über die eigene Schule hinaus zugänglich zu machen. Offene Lizenzen schaffen Klarheit darüber, was andere mit den eigenen Materialien tun dürfen. Sie ermöglichen die Weiterverwendung, Anpassung und Weitergabe unter definierten Bedingungen.
+## Fazit: Gute Ideen brauchen gute Strukturen
 
-Doch auch hier zeigte sich ein Problem: Der Weg zu passenden Materialien ist häufig zu aufwendig. Lehrkräfte haben wenig Zeit für umfangreiche Recherchen und möchten nicht aus zahlreichen Einzelmaterialien erst mühsam ein eigenes Unterrichtskonzept zusammenstellen.
+![Blumen-Feedback-Wall](IMG_3652.jpeg)
 
-Die Diskussion führte deshalb zurück zu einer zentralen Frage: Was ist der konkrete Mehrwert von OER für Lehrkräfte?
-
-Wenn selbst erstellte Materialien mit KI schneller und passgenauer produziert werden können, wenn vorhandene Materialien schwer auffindbar sind und wenn ihre Qualität nicht zuverlässig eingeschätzt werden kann, wird es schwierig, Lehrkräfte für offene Bildungsmaterialien zu begeistern.
-
-Der Wunsch ist daher klar: Es braucht übersichtliche, verlässliche und gut strukturierte Plattformen, die Materialien nach Themen, Altersstufen und Prüfungsanforderungen sortieren und eine fachliche Qualitätssicherung bieten.
-
-## Mein Fazit: Gute Ideen brauchen gute Strukturen
-
-Die TUN-Konferenz 2026 hat viele spannende Impulse geliefert und gleichzeitig einige grundlegende Herausforderungen sichtbar gemacht.
-
-Im Bereich der Demokratiebildung wurde deutlich, dass Schule kein politisch neutraler Raum im Sinne völliger Haltungslosigkeit sein kann. Demokratie muss gelebt, vermittelt und verteidigt werden. Dafür brauchen Lehrkräfte nicht nur rechtliche Orientierung, sondern auch Austausch, gegenseitige Unterstützung und den Mut, Haltung zu zeigen.
-
-Beim Thema OER zeigte sich dagegen eine andere, aber ebenso wichtige Herausforderung: Offenheit allein überzeugt noch nicht. Damit offene Bildungsmaterialien im Schulalltag wirklich ankommen, müssen sie leicht auffindbar, qualitativ hochwertig und unmittelbar nutzbar sein. Lehrkräfte brauchen einen erkennbaren Mehrwert und dürfen nicht mit der zusätzlichen Arbeit der Recherche, Prüfung und Anpassung allein gelassen werden.
-
-Künstliche Intelligenz verschärft diese Fragen teilweise, eröffnet aber auch neue Möglichkeiten. Gerade deshalb sind Orientierung, rechtliche Klarheit und ein kritischer Umgang mit den neuen Technologien wichtig.
-
-Was bleibt, ist die Erkenntnis, dass wir Schule nicht allein verändern können. Es braucht Menschen, die Ideen teilen, Erfahrungen austauschen, Fragen stellen und gemeinsam nach Lösungen suchen.
+Die TUN-Konferenz 2026 hat viele spannende Impulse geliefert und gleichzeitig einige grundlegende Herausforderungen sichtbar gemacht. Im Bereich der Demokratiebildung wurde deutlich, dass Schule kein politisch neutraler Raum im Sinne völliger Haltungslosigkeit sein kann. Demokratie muss gelebt, vermittelt und verteidigt werden. Dafür brauchen Lehrkräfte nicht nur rechtliche Orientierung, sondern auch Austausch, gegenseitige Unterstützung und den Mut, Haltung zu zeigen. Beim Thema OER zeigte sich dagegen eine andere, aber ebenso wichtige Herausforderung: Offenheit allein überzeugt noch nicht. Damit offene Bildungsmaterialien im Schulalltag wirklich ankommen, müssen sie leicht auffindbar, qualitativ hochwertig und unmittelbar nutzbar sein. Lehrkräfte brauchen einen erkennbaren Mehrwert und dürfen nicht mit der zusätzlichen Arbeit der Recherche, Prüfung und Anpassung allein gelassen werden. Künstliche Intelligenz verschärft diese Fragen teilweise, eröffnet aber auch neue Möglichkeiten. Gerade deshalb sind Orientierung, rechtliche Klarheit und ein kritischer Umgang mit den neuen Technologien wichtig. Was bleibt, ist die Erkenntnis, dass wir Schule nicht allein verändern können. Es braucht Menschen, die Ideen teilen, Erfahrungen austauschen, Fragen stellen und gemeinsam nach Lösungen suchen. 
 
 Und genau dafür sind Veranstaltungen wie die TUN-Konferenz so wertvoll: Sie bringen Menschen zusammen, machen unterschiedliche Perspektiven sichtbar und zeigen, dass wir mit unseren Fragen und Herausforderungen nicht allein sind.
 
