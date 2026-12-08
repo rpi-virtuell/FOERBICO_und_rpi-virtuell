@@ -109,7 +109,7 @@ In fünf Sessions standen insbesondere zwei Themenkomplexe im Mittelpunkt: demok
 Den Auftakt bildete die Session „Mythos Neutralität – Demokratische Haltung im Schulalltag“ von Lauren Sychold vom Heinrich-Heine-Gymnasium Dortmund.
 Schon die Diskussion zu Beginn machte deutlich, wie viele Aspekte wir mit Demokratie verbinden: Freiheit, Meinungsfreiheit, Mitbestimmung, Menschenrechte, Gleichberechtigung, Toleranz und Teilhabe. Doch Demokratie ist weit mehr als eine Herrschaftsform. Sie ist auch eine Gesellschafts- und Lebensform – und damit etwas, das im schulischen Alltag täglich erfahrbar werden sollte. Fairness, Vielfalt, Solidarität und Selbstorganisation gehören ebenso dazu wie ein respektvolles Miteinander im Kollegium. Schließlich haben Lehrkräfte auch eine wichtige Vorbildfunktion.
 
-Besonders spannend war die Auseinandersetzung mit dem vermeintlichen Neutralitätsgebot. Ein zentraler Punkt der Session: Der Beutelsbacher Konsens beinhaltet kein allgemeines Neutralitätsgebot. Seine drei Grundprinzipien sind das Überwältigungsverbot, das Kontroversitätsgebot und die Schüler:innenorientierung. Das bedeutet: Schülerinnen und Schüler dürfen nicht politisch überwältigt werden. Kontroverse Themen müssen als solche behandelt werden. Gleichzeitig müssen ihre Interessen, Lebenswelten und Möglichkeiten zur eigenen Urteilsbildung berücksichtigt werden.
+Besonders spannend war die Auseinandersetzung mit dem vermeintlichen Neutralitätsgebot. Ein zentraler Punkt der Session: Der [Beutelsbacher Konsens](https://de.wikipedia.org/wiki/Beutelsbacher_Konsens) beinhaltet kein allgemeines Neutralitätsgebot. Seine drei Grundprinzipien sind das Überwältigungsverbot, das Kontroversitätsgebot und die Schüler:innenorientierung. Das bedeutet: Schülerinnen und Schüler dürfen nicht politisch überwältigt werden. Kontroverse Themen müssen als solche behandelt werden. Gleichzeitig müssen ihre Interessen, Lebenswelten und Möglichkeiten zur eigenen Urteilsbildung berücksichtigt werden.
 
 Aber bedeutet Kontroversität, dass wirklich jede Position gleichberechtigt im Raum stehen muss? Was ist beispielsweise mit Verschwörungserzählungen oder menschenfeindlichen Aussagen? Und wie gehen wir damit um, wenn politische Positionen zwar kontrovers diskutiert werden, rechtliche und verfassungsrechtliche Grenzen aber bereits klar definiert sind?
 
@@ -123,11 +123,9 @@ Die intensive Diskussion war ein positives Zeichen: Demokratiebildung bewegt vie
 
 ## OER: Offen ist gut – aber wie finden wir eigentlich das passende Material?
 
-Mit der Session „OER ist gut, macht aber viel Arbeit?“ von Henry Steinhau (iRights.Lab) begann der zweite große Themenblock. Eine überraschende Erkenntnis gleich zu Beginn: Für viele Teilnehmende war Open Educational Resources (OER) noch völliges Neuland. Die Begriffe, Plattformen und Möglichkeiten waren kaum bekannt. Dabei begegnen uns Fragen des Urheberrechts im schulischen Alltag ständig. Darf ich ein Bild verwenden? Kann ich ein Arbeitsblatt weitergeben? Welche Rechte habe ich an selbst erstellten Materialien? Und was passiert, wenn ich Inhalte aus unterschiedlichen Quellen miteinander kombiniere?
+Mit der Session „OER ist gut, macht aber viel Arbeit?“ von Henry Steinhau von [irights.info](https://irights.info/) begann der zweite große Themenblock. Eine überraschende Erkenntnis gleich zu Beginn: Für viele Teilnehmende war Open Educational Resources (OER) noch völliges Neuland. Die Begriffe, Plattformen und Möglichkeiten waren kaum bekannt. Dabei begegnen uns Fragen des Urheberrechts im schulischen Alltag ständig. Darf ich ein Bild verwenden? Kann ich ein Arbeitsblatt weitergeben? Welche Rechte habe ich an selbst erstellten Materialien? Und was passiert, wenn ich Inhalte aus unterschiedlichen Quellen miteinander kombiniere?
 
-Henry Steinhau von [irights.info](https://irights.info/) gab einen Einblick in die rechtlichen Grundlagen und zeigte, wie [Creative-Commons-Lizenzen](https://creativecommons.org/) dabei helfen können, Materialien rechtssicher zu teilen und weiterzuverwenden.
-
-Ein wichtiger Punkt: Urheberrecht und Nutzungsrechte sind nicht dasselbe. Urheber:innen bleiben Urheber:innen ihrer Werke, können aber anderen bestimmte Nutzungsrechte einräumen. Creative-Commons-Lizenzen bieten dafür vorformulierte Möglichkeiten.
+Dazu gab Henry Steinhau einen Einblick in die rechtlichen Grundlagen und zeigte, wie [Creative-Commons-Lizenzen](https://creativecommons.org/) dabei helfen können, Materialien rechtssicher zu teilen und weiterzuverwenden. Ein wichtiger Punkt: Urheberrecht und Nutzungsrechte sind nicht dasselbe. Urheber:innen bleiben Urheber:innen ihrer Werke, können aber anderen bestimmte Nutzungsrechte einräumen. Creative-Commons-Lizenzen bieten dafür vorformulierte Möglichkeiten.
 
 Doch wie findet man überhaupt geeignetes Material?
 
@@ -149,7 +147,7 @@ Die nächste Session mit Christina König vom [FWU](https://fwu.de/) griff eine 
 
 In der Diskussion wurde deutlich, dass viele Lehrkräfte sich eine verlässliche redaktionelle Begleitung wünschen. Ein Mehraugenprinzip, bei dem Materialien von anderen Lehrkräften geprüft werden, könnte helfen. Gleichzeitig stellt sich die Frage, wer diese Arbeit übernimmt und wie viel Zeit dafür zur Verfügung steht. Denn Qualität ist nicht immer objektiv. Was eine Lehrkraft als gelungenes Material empfindet, muss für eine andere noch lange nicht passen.
 
-Die Diskussion machte aber auch ein grundlegendes Problem sichtbar: Viele Lehrkräfte kennen Plattformen wie [Mundo](https://mundo.schule/) überhaupt nicht. Und selbst wenn sie bekannt sind, ist der persönliche Mehrwert von OER nicht automatisch erkennbar.
+Der Austausch machte aber auch ein grundlegendes Problem sichtbar: Viele Lehrkräfte kennen Plattformen wie [Mundo](https://mundo.schule/) überhaupt nicht. Und selbst wenn sie bekannt sind, ist der persönliche Mehrwert von OER nicht automatisch erkennbar.
 
 ## KI trifft OER: Neue Möglichkeiten, neue rechtliche Grauzonen
 
