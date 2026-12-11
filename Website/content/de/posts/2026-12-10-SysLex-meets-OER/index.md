@@ -4,7 +4,7 @@
 creativeWorkStatus: 
 name: 'SysLex meets OER'
 description: >-
-  Am 01. Mai 2025 ging ein neues theologisches Lexikon online: das Onlinelexikon Systematische Theologie. Corinna aus dem rpi-virtuell-Team und Phillip aus dem FOERBICO-Team haben sich mit den Herausgeberinnen Frederike van Oorschot und Kinga Zeller zu einem Gespräch am 04.12.2026 über Zoom getroffen um über Open Access in der Theologie sowie den Transfer von Wissenschaft in die Praxis zu reden..
+  Am 01. Mai 2025 ging ein neues theologisches Lexikon online: das Onlinelexikon Systematische Theologie. Corinna aus dem rpi-virtuell-Team und Phillip aus dem FOERBICO-Team haben sich mit den Herausgeberinnen Frederike van Oorschot und Kinga Zeller zu einem Gespräch am 04.12.2026 über Zoom getroffen um über Open Access in der Theologie sowie den Transfer von Wissenschaft in die Praxis zu reden.
 license: https://creativecommons.org/licenses/by/4.0/deed.de
 id: https://oer.community/tun-konferenz-2026
 creator:
@@ -58,11 +58,11 @@ url: syslex-meets-oer
 Am 01. Mai 2025 ging ein neues theologisches Lexikon online: das Onlinelexikon Systematische Theologie oder kurz [SysLex](https://syslex-online.de/). Die Herausgeber:innen wollen damit „theologisches Wissen open access der interessierten Öffentlichkeit zugänglich“ machen. Dabei ist es das Ziel des SysLex, problemorientiert und gegenwartsorientiert, prägnant in Kurz- und Langartikeln, vernetzt mit Onlinequellen und Literatur, divers in Personen und Themen, nach wissenschaftlichen und Open-Science-Standards, frei von kommerziellen Interessen zu sein. Einer der am 1. Mai veröffentlichten Artikel trägt den Titel „[Mensch (ethisch)](https://syslex-online.de/articles/mensch-ethisch-version-1-0/)" und wurde von Clemens Wustmans verfasst. Dieser ist die Grundlage für unseren SysLex-Baukasten (dazu aber später mehr).
 
 
-Corinna aus dem rpi-virtuell-Team und Phillip aus dem FOERBICO-Team haben sich mit den Herausgeberinnen Frederike van Oorschot und Kinga Zeller zu einem Gespräch am 04.12.2026 über Zoom getroffen.
+Corinna aus dem Team von [rpi-virtuell](https://rpi-virtuell.de/) und Phillip aus dem FOERBICO-Team haben sich mit den Herausgeberinnen Frederike van Oorschot und Kinga Zeller zu einem Gespräch am 04.12.2026 über Zoom getroffen.
 
 ## Wie alles begann
 
-Die Idee für das SysLex entstand über einen Gesprächsgang auf Twitter. Die Lexika [WiReLex](https://www.die-bibel.de/de/wirelex/wirelex) und [WiBiLex](https://www.die-bibel.de/wibilex) seien praktisch und so etwas wäre für die systematische Theologie auch hilfreich. Daraufhin habe man ein digitales Treffen arrangiert und eine Gruppe bildete sich, die ein Systematisches Onlinelexikon ins Rollen brachte. Es dauerte fünf Jahre bis zur Veröffentlichung. Kinga Zeller betont, dass Zugänglichkeit für die kirchliche Praxis zu schaffen das Ziel sei. Eine kleine Parallele zu einer unserer religionspädagogischen Communities: Auch das relilab hat sich in Folge von Twitter-Gesprächen und dem wöchentlichen #relichat gegründet.
+Die Idee für das SysLex entstand über einen Gesprächsgang auf Twitter. Die Lexika [WiReLex](https://www.die-bibel.de/de/wirelex/wirelex) und [WiBiLex](https://www.die-bibel.de/wibilex) seien praktisch und so etwas wäre für die systematische Theologie auch hilfreich. Daraufhin habe man ein digitales Treffen arrangiert und eine Gruppe bildete sich, die ein Systematisches Onlinelexikon ins Rollen brachte. Es dauerte fünf Jahre bis zur Veröffentlichung. Kinga Zeller betont, dass Zugänglichkeit für die kirchliche Praxis zu schaffen das Ziel sei. Eine kleine Parallele zu einer unserer religionspädagogischen Communities: Auch das [relilab](https://relilab.org/) hat sich in Folge von Twitter-Gesprächen und dem wöchentlichen #relichat gegründet.
 
 ## Open Access hat mit mehr als nur Zugänglichkeit zu tun
 
@@ -86,4 +86,4 @@ Beide Herausgeberinnen betonen im Laufe des Gesprächs, dass das SysLex nur funk
 
 ---
 
-Die sprachliche und grammatische Überarbeitung des Textes erfolgte mit Unterstützung von DeepSeek V4 Flash 0731 über ChatAI der GWDG. Die inhaltliche Verantwortung liegt vollständig bei den Autorinnen und Autoren.
+Die sprachliche und grammatische Überarbeitung des Textes erfolgte mit Unterstützung von DeepSeek V4 Flash 0731 über ChatAI der [GWDG](https://gwdg.de/). Die inhaltliche Verantwortung liegt vollständig bei den Autorinnen und Autoren.
